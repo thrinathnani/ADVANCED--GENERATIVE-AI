@@ -1,0 +1,206 @@
+
+
+# ==========================================
+# Problem 1: Unique Words in a Sentence
+# ==========================================
+
+sentence = "python is easy and python is powerful"
+
+words = sentence.split()
+# Convert list into set to remove duplicates
+unique_words = set(words)
+
+
+print("Problem 1:")
+print("Unique words count:", len(unique_words))
+print("Unique words:", unique_words)
+print("-" * 50)
+     
+Problem 1:
+Unique words count: 5
+Unique words: {'powerful', 'python', 'and', 'easy', 'is'}
+--------------------------------------------------
+
+# ==========================================
+# Problem 2: Highest Salary from Employee Data
+# ==========================================
+
+employees = {
+    "Ravi": 75000,
+    "Anita": 68000,
+    "Kiran": 72000
+}
+
+highest_employee = max(employees, key=employees.get)
+highest_salary = employees[highest_employee]
+
+print("Problem 2:")
+print("Highest Salary:", highest_employee, "-", highest_salary)
+print("-" * 50)
+
+     
+Problem 2:
+Highest Salary: Ravi - 75000
+--------------------------------------------------
+
+# ==========================================
+# Problem 3: Find Maximum and Minimum Values
+# ==========================================
+
+numbers = [45, 22, 89, 10, 66]
+
+max_value = numbers[0]
+min_value = numbers[0]
+
+for num in numbers:
+    if num > max_value:
+        max_value = num
+    if num < min_value:
+        min_value = num
+
+print("Problem 3:")
+print("List:", numbers)
+print("Max:", max_value)
+print("Min:", min_value)
+print("-" * 50)
+
+     
+Problem 3:
+List: [45, 22, 89, 10, 66]
+Max: 89
+Min: 10
+--------------------------------------------------
+
+# ==========================================
+# Problem 4: Count Products Above 1000
+# ==========================================
+
+prices = [450, 1200, 899, 1500, 300]
+
+count = 0
+
+for price in prices:
+    if price > 1000:
+        count += 1
+
+print("Problem 4:")
+print("Products above 1000:", count)
+print("-" * 50)
+
+     
+Problem 4:
+Products above 1000: 2
+--------------------------------------------------
+
+# ==========================================
+# Problem 5: Calculate Attendance Percentage
+# ==========================================
+
+attendance = ["P", "P", "A", "P", "P"]
+
+present_count = attendance.count("P")
+total_days = len(attendance)
+
+attendance_percentage = (present_count / total_days) * 100
+
+print("Problem 5:")
+print("Attendance Percentage:", attendance_percentage)
+print("-" * 50)
+
+     
+Problem 5:
+Attendance Percentage: 80.0
+--------------------------------------------------
+
+# ==========================================
+# Problem 6: Remove Duplicate Phone Numbers
+# ==========================================
+
+phone_numbers = [9876543210, 9123456789, 9876543210]
+
+unique_numbers = set(phone_numbers)
+
+print("Problem 6:")
+print("Unique phone numbers:", unique_numbers)
+print("-" * 50)
+     
+Problem 6:
+Unique phone numbers: {9876543210, 9123456789}
+--------------------------------------------------
+
+# ==========================================
+# Problem 7: Count Character Frequency
+# ==========================================
+
+text = "pytphon"
+char_count = {}
+
+for char in text:
+    if char in char_count:
+        char_count[char] += 1
+    else:
+        char_count[char] = 1
+
+print("Problem 7:")
+print(char_count)
+print("-" * 50)
+     
+Problem 7:
+{'p': 2, 'y': 1, 't': 1, 'h': 1, 'o': 1, 'n': 1}
+--------------------------------------------------
+
+# ==========================================
+# Problem 8: Convert List to Tuple
+# ==========================================
+
+my_list = [10, 20, 30]
+
+my_tuple = tuple(my_list)
+
+print("Problem 8:")
+print("Tuple:", my_tuple)
+print("-" * 50)
+     
+Problem 8:
+Tuple: (10, 20, 30)
+--------------------------------------------------
+
+# ==========================================
+# Problem 9: Check if Key Exists in Dictionary
+# ==========================================
+
+employees_data = {
+    "Ravi": 75000,
+    "Anita": 68000,
+    "Kiran": 72000
+}
+
+key_to_check = "Ravi"
+
+print("Problem 9:")
+if key_to_check in employees_data:
+    print("Employee exists")
+else:
+    print("Employee does not exist")
+print("-" * 50)
+     
+Problem 9:
+Employee exists
+--------------------------------------------------
+
+# ==========================================
+# Problem 10: Calculate Average Marks
+# ==========================================
+
+marks = [70, 75, 80, 65]
+
+total = sum(marks)
+average = total / len(marks)
+
+print("Problem 10:")
+print("Average Marks:", average)
+print("-" * 50)
+     
+Problem 10:
+Average Marks: 72.5
+--------------------------------------------------
